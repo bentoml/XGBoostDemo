@@ -40,7 +40,7 @@ Tag                                Module                   Size        Creation
 iris_bst:2a2vn3d4twd4rf6f          bentoml.xgboost          5.94 KiB    2025-08-19 01:42:49
 ```
 
-# Run BentoML Service
+## Run BentoML Service
 
 In this project, we provide multiple BentoML Services for the XGBoost model for different use cases:
 
